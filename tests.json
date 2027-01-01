@@ -1,0 +1,51 @@
+[
+  {
+    "name": "Role-based sign-in and access",
+    "covers": [
+      "auth",
+      "roles",
+      "RLS",
+      "inactive users"
+    ]
+  },
+  {
+    "name": "Product catalogue and stock",
+    "covers": [
+      "image uploads",
+      "variants",
+      "SKU",
+      "barcode",
+      "archive",
+      "stock adjustment"
+    ]
+  },
+  {
+    "name": "Cashier POS checkout",
+    "covers": [
+      "scanner",
+      "cart",
+      "payment methods",
+      "atomic sale",
+      "stock movement"
+    ]
+  },
+  {
+    "name": "Online order lifecycle",
+    "covers": [
+      "order status",
+      "dispatch",
+      "tracking",
+      "audit"
+    ]
+  },
+  {
+    "name": "Website content management",
+    "covers": [
+      "hero",
+      "offers",
+      "sections",
+      "footer",
+      "social links"
+    ]
+  }
+]
