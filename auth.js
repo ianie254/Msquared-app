@@ -1,5 +1,5 @@
 import {createElement,Eye,EyeOff,Mail,Lock} from 'lucide';
-import logo from './assets/logo.png';
+import logo from './logo.png';
 import './ms.css';
 export const needsPassword=/type=(recovery|invite)/.test(location.hash);
 const icon=i=>createElement(i,{width:18,height:18,'aria-hidden':'true'}).outerHTML;

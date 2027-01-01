@@ -1,5 +1,5 @@
 import JsBarcode from 'jsbarcode';
-import logo from './assets/logo.png';
+import logo from './logo.png';
 const beep=()=>{try{const a=new AudioContext();for(let i=0;i<12;i++){const o=a.createOscillator(),g=a.createGain();o.type='square';o.frequency.value=160;g.gain.value=.03;o.connect(g).connect(a.destination);o.start(a.currentTime+i*.09);o.stop(a.currentTime+i*.09+.05)}setTimeout(()=>a.close(),1500)}catch{}};
 export function showReceipt({sale,items,method,cashier,money,safe}){
 const row=(l,v,c='')=>`<div class="r ${c}"><span>${l}</span><span>${v}</span></div>`;
